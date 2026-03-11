@@ -1,0 +1,6 @@
+@UsandoVerbosHTTP_HostAddress = http://localhost:5065
+
+GET {{UsandoVerbosHTTP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
